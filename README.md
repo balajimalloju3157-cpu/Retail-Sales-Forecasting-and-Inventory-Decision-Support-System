@@ -81,3 +81,6 @@ Retail-Sales-Forecasting-and-Inventory-Decision-Support-System/
 ## Conclusion
 
 This project demonstrates how sales analysis and demand forecasting can support better inventory planning and retail business decisions.
+
+## Git Assignment Update
+Updated using Google Antigravity.
